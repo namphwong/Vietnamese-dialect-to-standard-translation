@@ -1,1 +1,1 @@
-# Vietnamese-dialect-to-standard-translation-by-BARTpho
+# BARTpho-Vietnamese-dialect-to-standard-translation
